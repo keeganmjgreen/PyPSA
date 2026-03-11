@@ -79,23 +79,6 @@ class MapPlotter:
             Subset of buses to plot
 
         """
-        """Initialize MapPlotGenerator instance.
-
-        Parameters
-        ----------
-        n : Network
-            The PyPSA network to plot
-        layout : networkx.drawing.layout, optional
-            Layout function to use for node positioning
-        boundaries : tuple[float, float, float, float], optional
-            Plot boundaries as [xmin, xmax, ymin, ymax]
-        margin : float, default 0.05
-            Margin around plot boundaries
-        jitter : float, optional
-            Amount of random noise to add to node positions
-        buses : pd.Index, optional
-            Subset of buses to plot
-        """
         self._n = n
         self._x = None
         self._y = None
