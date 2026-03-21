@@ -1021,7 +1021,9 @@ class SubNetworkPowerFlowMixin:
         For the outage of branch l, the new flow on branch k is
         given in terms of the flow before the outage
 
-        f_k^after = f_k^before + BODF_{kl} f_l^before
+        BODF_{kl}  = (f_k^after - f_k^before) / f_l^before
+
+        # The fraction of the outed flow that is redistributed to branch k.
 
         Note that BODF_{ll} = -1.
 
