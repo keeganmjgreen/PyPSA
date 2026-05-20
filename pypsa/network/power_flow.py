@@ -893,7 +893,7 @@ class NetworkPowerFlowMixin(_NetworkABC):
 
     def lpf_contingency(
         self,
-        snapshots: Sequence | str | int | pd.Timestamp | None = None,
+        snapshots: str | int | pd.Timestamp | None = None,
         branch_outages: Sequence | None = None,
     ) -> pd.DataFrame:
         """Compute linear power flow for a selection of branch outages.
