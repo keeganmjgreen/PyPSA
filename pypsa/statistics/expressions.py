@@ -512,7 +512,7 @@ class StatisticsAccessor(AbstractStatisticsAccessor):
         components : str | Sequence[str] | None, default=None
             Components to include in the calculation. If None, includes all one-port
             and branch components. Available components are 'Generator', 'StorageUnit',
-            'Store', 'Load', 'Line', 'Transformer' and'Link'.
+            'Store', 'Load', 'Line', 'Transformer' and 'Link'.
         groupby_method : Callable | str, default="sum"
             Function to aggregate groups when using the groupby parameter.
             Any pandas aggregation function can be used.
@@ -629,7 +629,7 @@ class StatisticsAccessor(AbstractStatisticsAccessor):
         components : str | Sequence[str] | None, default=None
             Components to include in the calculation. If None, includes all one-port
             and branch components. Available components are 'Generator', 'StorageUnit',
-            'Store', 'Load', 'Line', 'Transformer' and'Link'.
+            'Store', 'Load', 'Line', 'Transformer' and 'Link'.
         groupby_method : Callable | str, default="sum"
             Function to aggregate groups when using the groupby parameter.
             Any pandas aggregation function can be used.
@@ -738,7 +738,7 @@ class StatisticsAccessor(AbstractStatisticsAccessor):
         components : str | Sequence[str] | None, default=None
             Components to include in the calculation. If None, includes all one-port
             and branch components. Available components are 'Generator', 'StorageUnit',
-            'Store', 'Load', 'Line', 'Transformer' and'Link'.
+            'Store', 'Load', 'Line', 'Transformer' and 'Link'.
         groupby_method : Callable | str, default="sum"
             Function to aggregate groups when using the groupby parameter.
             Any pandas aggregation function can be used.
@@ -849,7 +849,7 @@ class StatisticsAccessor(AbstractStatisticsAccessor):
         components : str | Sequence[str] | None, default=None
             Components to include in the calculation. If None, includes all one-port
             and branch components. Available components are 'Generator', 'StorageUnit',
-            'Store', 'Load', 'Line', 'Transformer' and'Link'.
+            'Store', 'Load', 'Line', 'Transformer' and 'Link'.
         groupby_method : Callable | str, default="sum"
             Function to aggregate groups when using the groupby parameter.
             Any pandas aggregation function can be used.
@@ -1139,7 +1139,7 @@ class StatisticsAccessor(AbstractStatisticsAccessor):
         components : str | Sequence[str] | None, default=None
             Components to include in the calculation. If None, includes all one-port
             and branch components. Available components are 'Generator', 'StorageUnit',
-            'Store', 'Load', 'Line', 'Transformer' and'Link'.
+            'Store', 'Load', 'Line', 'Transformer' and 'Link'.
         groupby_method : Callable | str, default="sum"
             Function to aggregate groups when using the groupby parameter.
             Any pandas aggregation function can be used.
@@ -1261,7 +1261,7 @@ class StatisticsAccessor(AbstractStatisticsAccessor):
         components : str | Sequence[str] | None, default=None
             Components to include in the calculation. If None, includes all one-port
             and branch components. Available components are 'Generator', 'StorageUnit',
-            'Store', 'Load', 'Line', 'Transformer' and'Link'.
+            'Store', 'Load', 'Line', 'Transformer' and 'Link'.
         groupby_method : Callable | str, default="sum"
             Function to aggregate groups when using the groupby parameter.
             Any pandas aggregation function can be used.
@@ -1382,7 +1382,7 @@ class StatisticsAccessor(AbstractStatisticsAccessor):
         components : str | Sequence[str] | None, default=None
             Components to include in the calculation. If None, includes all one-port
             and branch components. Available components are 'Generator', 'StorageUnit',
-            'Store', 'Load', 'Line', 'Transformer' and'Link'.
+            'Store', 'Load', 'Line', 'Transformer' and 'Link'.
         groupby_method : Callable | str, default="sum"
             Function to aggregate groups when using the groupby parameter.
             Any pandas aggregation function can be used.
@@ -1493,7 +1493,7 @@ class StatisticsAccessor(AbstractStatisticsAccessor):
         components : str | Sequence[str] | None, default=None
             Components to include in the calculation. If None, includes all one-port
             and branch components. Available components are 'Generator', 'StorageUnit',
-            'Store', 'Load', 'Line', 'Transformer' and'Link'.
+            'Store', 'Load', 'Line', 'Transformer' and 'Link'.
         groupby_method : Callable | str, default="sum"
             Function to aggregate groups when using the groupby parameter.
             Any pandas aggregation function can be used.
@@ -1663,7 +1663,7 @@ class StatisticsAccessor(AbstractStatisticsAccessor):
         components : str | Sequence[str] | None, default=None
             Components to include in the calculation. If None, includes all one-port
             and branch components. Available components are 'Generator', 'StorageUnit',
-            'Store', 'Load', 'Line', 'Transformer' and'Link'.
+            'Store', 'Load', 'Line', 'Transformer' and 'Link'.
         groupby_method : Callable | str, default="sum"
             Function to aggregate groups when using the groupby parameter.
             Any pandas aggregation function can be used.
@@ -1785,7 +1785,7 @@ class StatisticsAccessor(AbstractStatisticsAccessor):
         components : str | Sequence[str] | None, default=None
             Components to include in the calculation. If None, includes all one-port
             and branch components. Available components are 'Generator', 'StorageUnit',
-            'Store', 'Load', 'Line', 'Transformer' and'Link'.
+            'Store', 'Load', 'Line', 'Transformer' and 'Link'.
         groupby_method : Callable | str, default="sum"
             Function to aggregate groups when using the groupby parameter.
             Any pandas aggregation function can be used.
@@ -1889,7 +1889,7 @@ class StatisticsAccessor(AbstractStatisticsAccessor):
         components : str | Sequence[str] | None, default=None
             Components to include in the calculation. If None, includes all one-port
             and branch components. Available components are 'Generator', 'StorageUnit',
-            'Store', 'Load', 'Line', 'Transformer' and'Link'.
+            'Store', 'Load', 'Line', 'Transformer' and 'Link'.
         groupby_method : Callable | str, default="sum"
             Function to aggregate groups when using the groupby parameter.
             Any pandas aggregation function can be used.
@@ -1995,7 +1995,7 @@ class StatisticsAccessor(AbstractStatisticsAccessor):
         components : str | Sequence[str] | None, default=None
             Components to include in the calculation. If None, includes all one-port
             and branch components. Available components are 'Generator', 'StorageUnit',
-            'Store', 'Load', 'Line', 'Transformer' and'Link'.
+            'Store', 'Load', 'Line', 'Transformer' and 'Link'.
         groupby_method : Callable | str, default="sum"
             Function to aggregate groups when using the groupby parameter.
             Any pandas aggregation function can be used.
@@ -2116,7 +2116,7 @@ class StatisticsAccessor(AbstractStatisticsAccessor):
         components : str | Sequence[str] | None, default=None
             Components to include in the calculation. If None, includes all one-port
             and branch components. Available components are 'Generator', 'StorageUnit',
-            'Store', 'Load', 'Line', 'Transformer' and'Link'.
+            'Store', 'Load', 'Line', 'Transformer' and 'Link'.
         groupby_method : Callable | str, default="sum"
             Function to aggregate groups when using the groupby parameter.
             Any pandas aggregation function can be used.
@@ -2261,7 +2261,7 @@ class StatisticsAccessor(AbstractStatisticsAccessor):
         components : str | Sequence[str] | None, default=None
             Components to include in the calculation. If None, includes all one-port
             and branch components. Available components are 'Generator', 'StorageUnit',
-            'Store', 'Load', 'Line', 'Transformer' and'Link'.
+            'Store', 'Load', 'Line', 'Transformer' and 'Link'.
         groupby_method : Callable | str, default="sum"
             Function to aggregate groups when using the groupby parameter.
             Any pandas aggregation function can be used.
@@ -2373,7 +2373,7 @@ class StatisticsAccessor(AbstractStatisticsAccessor):
         components : str | Sequence[str] | None, default=None
             Components to include in the calculation. If None, includes all one-port
             and branch components. Available components are 'Generator', 'StorageUnit',
-            'Store', 'Load', 'Line', 'Transformer' and'Link'.
+            'Store', 'Load', 'Line', 'Transformer' and 'Link'.
         groupby_method : Callable | str, default="sum"
             Function to aggregate groups when using the groupby parameter.
             Any pandas aggregation function can be used.
@@ -2488,7 +2488,7 @@ class StatisticsAccessor(AbstractStatisticsAccessor):
         components : str | Sequence[str] | None, default=None
             Components to include in the calculation. If None, includes all one-port
             and branch components. Available components are 'Generator', 'StorageUnit',
-            'Store', 'Load', 'Line', 'Transformer' and'Link'.
+            'Store', 'Load', 'Line', 'Transformer' and 'Link'.
         groupby_method : Callable | str, default="sum"
             Function to aggregate groups when using the groupby parameter.
             Any pandas aggregation function can be used.
@@ -2629,7 +2629,7 @@ class StatisticsAccessor(AbstractStatisticsAccessor):
         components : str | Sequence[str] | None, default=None
             Components to include in the calculation. If None, includes all one-port
             and branch components. Available components are 'Generator', 'StorageUnit',
-            'Store', 'Load', 'Line', 'Transformer' and'Link'.
+            'Store', 'Load', 'Line', 'Transformer' and 'Link'.
         groupby_method : Callable | str, default="sum"
             Function to aggregate groups when using the groupby parameter.
             Any pandas aggregation function can be used.
