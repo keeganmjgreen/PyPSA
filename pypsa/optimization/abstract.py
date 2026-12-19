@@ -387,7 +387,7 @@ class OptimizationAbstractMixin(OptimizationAbstractMGAMixin):
         Parameters
         ----------
         snapshots : list-like, optional
-            Set of snapshots to consider in the optimization. The default is None.
+            Set of snapshots to consider in the optimization. Defaults to None.
         branch_outages : list-like/pandas.Index/pandas.MultiIndex, optional
             Subset of passive branches to consider as possible outages. If a list
             or a pandas.Index is passed, it is assumed to identify lines. If a
@@ -499,13 +499,13 @@ class OptimizationAbstractMixin(OptimizationAbstractMGAMixin):
         Parameters
         ----------
         snapshots : list-like
-            Set of snapshots to consider in the optimization. The default is None.
+            Set of snapshots to consider in the optimization. Defaults to None.
         horizon : int
             Number of snapshots to consider in each iteration. Defaults to 100.
         overlap : int
             Number of snapshots to overlap between two iterations. Defaults to 0.
         **kwargs:
-            Keyword argument used by `linopy.Model.solve`, such as `solver_name`,
+            Keyword argument used by `optimize()`, such as `solver_name`,
 
         """
         n = self._n
